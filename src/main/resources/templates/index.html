@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>災害用持ち物チェック</title>
+</head>
+<body>
+<h1>災害用持ち物チェック</h1>
+
+<form>
+    <ul>
+        <li th:each="item : ${items}">
+            <label>
+                <input type="checkbox" />
+                <span th:text="${item}"></span>
+            </label>
+        </li>
+    </ul>
+</form>
+
+</body>
+</html>
